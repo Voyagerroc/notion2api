@@ -210,6 +210,8 @@ notion2api/
 └── pyproject.toml, requirements.txt, uv.lock
 ```
 
+`Dockerfile` and `docker-compose.yml` come from upstream and are not built or tested in CI. They listen on port 8000, not 8765, and compose publishes that port on all host interfaces, unlike the loopback-only `notion-ai-server`. Set `API_KEY` and restrict the port mapping before using them.
+
 ---
 
 ## Validation and boundaries
@@ -227,7 +229,7 @@ CI runs the offline suite, basic source/test lint, wheel-content checks and actu
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for the locked setup, test isolation and dependency-update procedure.
 
-- **Issues & Discussions**: Check the [Issues Tab](https://github.com/Voyagerroc/notion2api/issues) for open roadmaps and RFCs.
+- **Issues**: The [Issues tab](https://github.com/Voyagerroc/notion2api/issues) has the open roadmap (#1).
 - **Pull Requests**:
   1. Fork the repository.
   2. Create your feature branch (`git checkout -b feature/amazing-feature`).
