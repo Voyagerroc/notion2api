@@ -106,7 +106,7 @@ notion-ai-server --help
 
 These help commands are offline and do not read credentials or create state. To install commands in a persistent user tool environment instead, run `uv tool install --editable .` from the checkout and add the path reported by `uv tool dir --bin` to your PATH. No shell profile is modified by this project.
 
-For a reproducible development environment, install uv 0.12.5 and use `uv sync --locked --extra dev`; run commands with `uv run --locked --extra dev`. `uv.lock` pins the resolved dependency graph with platform/Python markers. A plain pip editable install uses the declared ranges rather than the lock.
+For a reproducible development environment, install uv 0.14.0 and use `uv sync --locked --extra dev`; run commands with `uv run --locked --extra dev`. `uv.lock` pins the resolved dependency graph with platform/Python markers. A plain pip editable install uses the declared ranges rather than the lock.
 
 ### Local state and compatibility
 
