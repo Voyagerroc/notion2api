@@ -1,6 +1,6 @@
 # Contributing
 
-Use Python 3.10+ and Git. Install uv 0.12.5, then run:
+Use Python 3.10+ and Git. Install uv 0.14.0, then run:
 
 ```console
 uv sync --locked --extra dev
