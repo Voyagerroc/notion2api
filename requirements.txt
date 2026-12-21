@@ -7,5 +7,5 @@ pydantic>=2.14.4,<3.0.0
 slowapi>=0.1.9,<1.0.0
 httpx>=0.29.0,<1.0.0
 websocket-client>=1.6.0,<2.0.0
-curl_cffi>=0.7.0,<1.0.0
+curl_cffi>=0.17.1,<1.0.0
 pytest>=8.0.0,<10.0.0
